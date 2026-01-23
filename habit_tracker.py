@@ -484,21 +484,17 @@ def reset():
 if __name__ == "__main__":
     cli()
 
-# ==================== 使用说明 ====================
+# ==================== use ====================
 """
-使用方法:
-1. 初始化数据库: python habit_tracker.py init
-2. 创建习惯: python habit_tracker.py create --name "running" --periodicity daily
-3. 标记完成: python habit_tracker.py complete --name "running"
-4. 列出习惯: python habit_tracker.py list-habits
-5. 查看统计: python habit_tracker.py stats
-6. 删除习惯: python habit_tracker.py delete --name "running"
-7. 导出数据: python habit_tracker.py export --format json
-8. 查看提醒: python habit_tracker.py reminders
-9. 创建演示: python habit_tracker.py demo
-10. 重置数据库: python habit_tracker.py reset
+initial: python habit_tracker.py init
+creat: python habit_tracker.py create --name "running" --periodicity daily
+mark done: python habit_tracker.py complete --name "running"
+list habit: python habit_tracker.py list-habits
+check stats: python habit_tracker.py stats
+delete: python habit_tracker.py delete --name "running"
+export: python habit_tracker.py export --format json
+reminder: python habit_tracker.py reminders
+create demo: python habit_tracker.py demo
+reset databases: python habit_tracker.py reset
 
-环境变量:
-设置 HABIT_TRACKER_DB 环境变量可以指定数据库路径
-例如: export HABIT_TRACKER_DB="my_habits.db"
-"""
+
